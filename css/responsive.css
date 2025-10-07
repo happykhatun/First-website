@@ -1,0 +1,128 @@
+@media(max-width:576px) {
+    .text-best {
+        margin-top: 20px;
+        font-size: 15px;
+    }
+
+    .text-heading {
+        font-size: 60px;
+        line-height: 70px;
+        position: relative;
+    }
+
+    .decore-bannar {
+        margin-top: -235px;
+        margin-left: 85px;
+        position: absolute;
+        width: 100%;
+        height: auto;
+    }
+
+    .text-service-1 {
+        font-size: 30px;
+    }
+
+    .text-2 {
+        font-size: 30px;
+    }
+
+    .about-heading {
+        font-size: 30px;
+    }
+
+    .slide-heading {
+        font-size: 28px;
+    }
+
+    .carousel-indicators {
+        top: 100%;
+        left: -70%;
+    }
+
+    span.prev-icon {
+        display: none;
+    }
+
+    span.next-icon {
+        display: none;
+    }
+
+    .logo-img {
+        display: block;
+        margin: auto;
+    }
+
+    .subs-heading {
+        width: 100%;
+    }
+
+    .subs-heading h2 {
+        font-size: 17px;
+    }
+
+    .input-type {
+        padding: 20px;
+    }
+
+    .subscribe-content i {
+        top: 26px;
+        left: 20px;
+    }
+
+    .footer-text h2 {
+        text-align: center;
+    }
+
+    .footer-text p {
+        text-align: center;
+        margin: auto;
+    }
+
+    .footer-heading h3 {
+        text-align: center;
+    }
+
+    .footer-list-part {
+        text-align: center;
+    }
+
+    .footer-icon a {
+        margin: auto;
+        margin-top: 40px;
+    }
+
+    .footer-img-part h4 {
+        text-align: center;
+    }
+
+    .google-img {
+        margin-left: 100px;
+    }
+
+    .box {
+        margin-left: 40px;
+    }
+    .about-content p{
+        font-size: 14px;
+    }
+    .about-card{
+        margin-top: 40px;
+        margin-left: 5px;
+    }
+    #slide-part{
+        margin-top: 100px;
+
+    }
+    .google-img{
+        gap: 10px;
+        margin-left: 5px;
+    }
+    .subs-btn{
+        padding: 10px 25px;
+    }
+    .subscribe-content i{
+        margin-left: -10px;
+    }
+
+
+}
